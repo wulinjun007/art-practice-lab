@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 790" role="img" aria-labelledby="title desc">
+<title id="title">色层与留白</title><desc id="desc">蓝色、橘红色与金色交叠的原创抽象主题插画，不是真实画作。</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f4f2e9"/><stop offset="1" stop-color="#e1e6dc"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d5673"/><stop offset="1" stop-color="#173949"/></linearGradient>
+ <pattern id="grain" width="29" height="23" patternUnits="userSpaceOnUse"><path d="M2 5h1M18 17h1M26 3h1M8 19h1" stroke="#374e4b" stroke-width="1" opacity=".15"/></pattern>
+</defs>
+<path fill="url(#paper)" d="M0 0h1100v790H0z"/><path fill="url(#grain)" d="M0 0h1100v790H0z"/>
+<path d="M0 625C155 562 232 390 400 362c119-20 207 42 333 25 149-20 236-145 367-159v562H0z" fill="url(#blue)"/>
+<path d="M-40 628c140-47 257-160 373-200-72 111-129 222-147 362H0Z" fill="#244d57" opacity=".72"/>
+<circle cx="695" cy="281" r="167" fill="#ce7058"/>
+<path d="M541 286c44-106 179-153 266-77-28-8-65-5-90 9 25-4 69 10 87 23-74-8-154 21-204 77-15 16-34 39-43 59-16-27-21-58-16-91Z" fill="#da8f76" opacity=".74"/>
+<path d="M111 231c125-64 242-65 365-15" fill="none" stroke="#d8b765" stroke-linecap="round" stroke-width="16"/>
+<path d="M186 276c58-28 122-39 183-32" fill="none" stroke="#bd824e" stroke-linecap="round" stroke-width="5"/>
+<path d="M435 505c82-57 172-88 276-77M429 520c93-51 190-73 284-64" fill="none" stroke="#d5be82" stroke-width="3" opacity=".8"/>
+<path d="M838 501c72-64 133-87 214-87-42 29-76 62-100 104 31-17 65-27 99-29-58 48-116 83-190 91-22 3-38-10-23-27 19-23 42-41 64-52-28 3-47 7-64 17Z" fill="#ddc47f" opacity=".91"/>
+<path d="M82 693h117M82 709h70M84 726h92" stroke="#dae6da" stroke-width="3" opacity=".46"/>
+<path d="M887 88l89 59M868 113l87 59" stroke="#354e4e" stroke-width="4" opacity=".35"/>
+</svg>

@@ -7,7 +7,8 @@
 - `index.html`：首页与交互演示
 - `decision.html`：决策与验证手册
 - `research.html`：GitHub 项目研究及实际测试边界
+- `design-systems.html`：设计规范与组件前 50 对标
 - `QA.md`：任务约定与验收记录
-- `performance-audit.md`：性能核查与后续验证建议
+- `performance-v2.md`：本次改版的性能核查；`performance-audit.md` 为旧版基线
 
 未连接外部 AI 服务；不提供收款、客户资料收集、消息发送或真实订单处理。源码和一手来源位于同一目录。
