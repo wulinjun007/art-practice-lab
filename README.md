@@ -8,6 +8,6 @@
 - `decision.html`：决策与验证手册
 - `research.html`：GitHub 项目研究及实际测试边界
 - `QA.md`：任务约定与验收记录
-- `performance-audit.md`：性能核查（完成后添加）
+- `performance-audit.md`：性能核查与后续验证建议
 
 未连接外部 AI 服务；不提供收款、客户资料收集、消息发送或真实订单处理。源码和一手来源位于同一目录。

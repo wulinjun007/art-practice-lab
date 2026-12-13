@@ -1,0 +1,459 @@
+{
+  "time": "2026-12-13T09:30:19.787Z",
+  "environment": {
+    "node": "v22.12.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "viewport": "1440x900",
+    "browser": "Google Chrome headless",
+    "conditions": "local HTTP, no-store, new browser context per attempt; browser process shared; no network throttling, other host workloads uncontrolled",
+    "iterations": 5
+  },
+  "files": [
+    {
+      "path": "app.js",
+      "bytes": 2865
+    },
+    {
+      "path": "decision-brief.md",
+      "bytes": 18020
+    },
+    {
+      "path": "decision.html",
+      "bytes": 24384
+    },
+    {
+      "path": "evidence.css",
+      "bytes": 1538
+    },
+    {
+      "path": "github-ranked.json",
+      "bytes": 23798
+    },
+    {
+      "path": "github-research.md",
+      "bytes": 26999
+    },
+    {
+      "path": "github-top20.json",
+      "bytes": 116289
+    },
+    {
+      "path": "index.html",
+      "bytes": 21781
+    },
+    {
+      "path": "local-baseline.json",
+      "bytes": 2081
+    },
+    {
+      "path": "primary-research.md",
+      "bytes": 8295
+    },
+    {
+      "path": "research.html",
+      "bytes": 42633
+    },
+    {
+      "path": "style.css",
+      "bytes": 10964
+    }
+  ],
+  "tests": [
+    {
+      "page": "index.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 402.57950000000005,
+      "requests": [
+        "http://127.0.0.1:59952/index.html",
+        "http://127.0.0.1:59952/style.css",
+        "http://127.0.0.1:59952/app.js"
+      ],
+      "failed": [],
+      "ttfb": 3.8000000044703484,
+      "domContentLoaded": 80.59999999403954,
+      "load": 82,
+      "fcp": 92,
+      "lcp": 92,
+      "transfer": 22081,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/style.css",
+          "transfer": 11264,
+          "duration": 11.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:59952/app.js",
+          "transfer": 3165,
+          "duration": 12
+        },
+        {
+          "name": "http://127.0.0.1:59952/favicon.ico",
+          "transfer": 300,
+          "duration": 1.2000000029802322
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 487.969875,
+      "requests": [
+        "http://127.0.0.1:59952/index.html",
+        "http://127.0.0.1:59952/style.css",
+        "http://127.0.0.1:59952/app.js"
+      ],
+      "failed": [],
+      "ttfb": 3.5,
+      "domContentLoaded": 27.799999997019768,
+      "load": 166.09999999403954,
+      "fcp": 208,
+      "lcp": 208,
+      "transfer": 22081,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/style.css",
+          "transfer": 11264,
+          "duration": 5.800000004470348
+        },
+        {
+          "name": "http://127.0.0.1:59952/app.js",
+          "transfer": 3165,
+          "duration": 6.0999999940395355
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 408.0012499999998,
+      "requests": [
+        "http://127.0.0.1:59952/index.html",
+        "http://127.0.0.1:59952/style.css",
+        "http://127.0.0.1:59952/app.js"
+      ],
+      "failed": [],
+      "ttfb": 1.3999999985098839,
+      "domContentLoaded": 58.29999999701977,
+      "load": 99.79999999701977,
+      "fcp": 132,
+      "lcp": 132,
+      "transfer": 22081,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/style.css",
+          "transfer": 11264,
+          "duration": 7.5999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:59952/app.js",
+          "transfer": 3165,
+          "duration": 6.4000000059604645
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 393.6768750000001,
+      "requests": [
+        "http://127.0.0.1:59952/index.html",
+        "http://127.0.0.1:59952/style.css",
+        "http://127.0.0.1:59952/app.js"
+      ],
+      "failed": [],
+      "ttfb": 1.3999999985098839,
+      "domContentLoaded": 85.79999999701977,
+      "load": 87,
+      "fcp": 92,
+      "lcp": 92,
+      "transfer": 22081,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/style.css",
+          "transfer": 11264,
+          "duration": 7.199999995529652
+        },
+        {
+          "name": "http://127.0.0.1:59952/app.js",
+          "transfer": 3165,
+          "duration": 7.799999997019768
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 366.073042,
+      "requests": [
+        "http://127.0.0.1:59952/index.html",
+        "http://127.0.0.1:59952/style.css",
+        "http://127.0.0.1:59952/app.js"
+      ],
+      "failed": [],
+      "ttfb": 0.6000000014901161,
+      "domContentLoaded": 16,
+      "load": 55.19999999552965,
+      "fcp": 76,
+      "lcp": 76,
+      "transfer": 22081,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/style.css",
+          "transfer": 11264,
+          "duration": 4.100000001490116
+        },
+        {
+          "name": "http://127.0.0.1:59952/app.js",
+          "transfer": 3165,
+          "duration": 4.0999999940395355
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 324.31566699999985,
+      "requests": [
+        "http://127.0.0.1:59952/decision.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 2.5,
+      "domContentLoaded": 9,
+      "load": 14.299999997019768,
+      "fcp": 72,
+      "lcp": 72,
+      "transfer": 24684,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 6.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 323.3741670000004,
+      "requests": [
+        "http://127.0.0.1:59952/decision.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.7999999970197678,
+      "domContentLoaded": 10.899999998509884,
+      "load": 13.100000001490116,
+      "fcp": 76,
+      "lcp": 76,
+      "transfer": 24684,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.7000000029802322
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 315.9090839999999,
+      "requests": [
+        "http://127.0.0.1:59952/decision.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.4000000059604645,
+      "domContentLoaded": 8.600000001490116,
+      "load": 9.399999998509884,
+      "fcp": 64,
+      "lcp": 64,
+      "transfer": 24684,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 2.600000001490116
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 313.1651670000001,
+      "requests": [
+        "http://127.0.0.1:59952/decision.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.7000000029802322,
+      "domContentLoaded": 5.5,
+      "load": 6.600000001490116,
+      "fcp": 68,
+      "lcp": 68,
+      "transfer": 24684,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 2.7999999970197678
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 353.9641249999995,
+      "requests": [
+        "http://127.0.0.1:59952/decision.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.6000000014901161,
+      "domContentLoaded": 8.800000004470348,
+      "load": 47.400000005960464,
+      "fcp": 88,
+      "lcp": 88,
+      "transfer": 24684,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.3000000044703484
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 317.5428330000004,
+      "requests": [
+        "http://127.0.0.1:59952/research.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.8000000044703484,
+      "domContentLoaded": 9.799999997019768,
+      "load": 11.599999994039536,
+      "fcp": 60,
+      "lcp": 60,
+      "transfer": 42933,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.600000001490116
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 317.5069160000003,
+      "requests": [
+        "http://127.0.0.1:59952/research.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.5999999940395355,
+      "domContentLoaded": 6.800000004470348,
+      "load": 8.300000004470348,
+      "fcp": 76,
+      "lcp": 76,
+      "transfer": 42933,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.5
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 359.4490000000005,
+      "requests": [
+        "http://127.0.0.1:59952/research.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.7999999970197678,
+      "domContentLoaded": 10.099999994039536,
+      "load": 50.69999999552965,
+      "fcp": 88,
+      "lcp": 88,
+      "transfer": 42933,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 320.88566700000047,
+      "requests": [
+        "http://127.0.0.1:59952/research.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 0.5,
+      "domContentLoaded": 11.599999994039536,
+      "load": 11.899999998509884,
+      "fcp": 60,
+      "lcp": 60,
+      "transfer": 42933,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 2.7000000029802322
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 336.3962080000001,
+      "requests": [
+        "http://127.0.0.1:59952/research.html",
+        "http://127.0.0.1:59952/evidence.css"
+      ],
+      "failed": [],
+      "ttfb": 1,
+      "domContentLoaded": 11,
+      "load": 21.19999999552965,
+      "fcp": 60,
+      "lcp": 60,
+      "transfer": 42933,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:59952/evidence.css",
+          "transfer": 1838,
+          "duration": 3.600000001490116
+        }
+      ]
+    }
+  ]
+}
