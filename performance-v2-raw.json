@@ -1,0 +1,1657 @@
+{
+  "time": "2026-12-13T09:42:26.799Z",
+  "environment": {
+    "node": "v22.12.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "viewport": "1440x900",
+    "browser": "Google Chrome headless",
+    "conditions": "local HTTP, no-store, new browser context per attempt; browser process shared; no network throttling, other host workloads uncontrolled",
+    "iterations": 5
+  },
+  "files": [
+    {
+      "path": ".git/COMMIT_EDITMSG",
+      "bytes": 50
+    },
+    {
+      "path": ".git/HEAD",
+      "bytes": 21
+    },
+    {
+      "path": ".git/config",
+      "bytes": 317
+    },
+    {
+      "path": ".git/description",
+      "bytes": 73
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "bytes": 478
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "bytes": 896
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "bytes": 4726
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "bytes": 189
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "bytes": 424
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "bytes": 1649
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "bytes": 416
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "bytes": 1374
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "bytes": 4898
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "bytes": 544
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "bytes": 1492
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "bytes": 2783
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "bytes": 2308
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "bytes": 3650
+    },
+    {
+      "path": ".git/index",
+      "bytes": 1362
+    },
+    {
+      "path": ".git/info/exclude",
+      "bytes": 240
+    },
+    {
+      "path": ".git/logs/HEAD",
+      "bytes": 427
+    },
+    {
+      "path": ".git/logs/refs/heads/main",
+      "bytes": 427
+    },
+    {
+      "path": ".git/logs/refs/remotes/origin/main",
+      "bytes": 292
+    },
+    {
+      "path": ".git/objects/04/99b582cf4e2e8dca20e4e1e2eb9a4febe44bf9",
+      "bytes": 4892
+    },
+    {
+      "path": ".git/objects/0a/e58ed718a36211bac793125f4614021de16e71",
+      "bytes": 604
+    },
+    {
+      "path": ".git/objects/0e/2d656240a6b51b0d5a4544093299582c96733f",
+      "bytes": 10387
+    },
+    {
+      "path": ".git/objects/0f/82b0f59b6f9fa46efa3619c41db1e66310edc5",
+      "bytes": 1695
+    },
+    {
+      "path": ".git/objects/11/aafec50b8ac7251d014af3ceca47477f103db3",
+      "bytes": 2170
+    },
+    {
+      "path": ".git/objects/18/2467306f7e9816ff82bb21bd33c6dd9de96394",
+      "bytes": 11723
+    },
+    {
+      "path": ".git/objects/26/c5a07e1dff4aff880b4afac6addb03ab54a088",
+      "bytes": 599
+    },
+    {
+      "path": ".git/objects/26/c6a60aba179dd766504a3caf573b4ffe8f0169",
+      "bytes": 8261
+    },
+    {
+      "path": ".git/objects/2d/d7e1bcf99a489c6597f5f05389372758251110",
+      "bytes": 1537
+    },
+    {
+      "path": ".git/objects/2e/53b260040e0173c8a595160a0fb8d6d1cc86ac",
+      "bytes": 3836
+    },
+    {
+      "path": ".git/objects/31/e806272168ee08e89e81112c1c1cf92cdc8c20",
+      "bytes": 159
+    },
+    {
+      "path": ".git/objects/54/f159f29f34d8a9ed00e7e7f118d35adfb76d7b",
+      "bytes": 481
+    },
+    {
+      "path": ".git/objects/5c/182bfe49c42b45a78cab3929f1d8f1ffbcca46",
+      "bytes": 9766
+    },
+    {
+      "path": ".git/objects/6a/524d180a4b28de500938e9055cbdf5b5584533",
+      "bytes": 4555
+    },
+    {
+      "path": ".git/objects/8a/836c7ec7bf0be7b92b48e469228aa7705605d6",
+      "bytes": 791
+    },
+    {
+      "path": ".git/objects/9d/60ee76e951a98432e145d4ac23cbe7a0befeb4",
+      "bytes": 550
+    },
+    {
+      "path": ".git/objects/a1/887a3f6bb30e4673a125aa75c6069753ab07a6",
+      "bytes": 10217
+    },
+    {
+      "path": ".git/objects/c1/f2e9c98a5aa81fa7e3bab6210a8e02223032ab",
+      "bytes": 200
+    },
+    {
+      "path": ".git/objects/c9/6e89b920d9e9e78e665bc08a239c9d218a2c80",
+      "bytes": 15449
+    },
+    {
+      "path": ".git/objects/d2/08dfc83b6d8a5d852e1ed6183ad54f97d361ea",
+      "bytes": 13026
+    },
+    {
+      "path": ".git/objects/e0/5a8e2d2afe34a13b4c74b9c141f099784aca6f",
+      "bytes": 2279
+    },
+    {
+      "path": ".git/objects/e5/5a6d5d29f79be5b1881c6933eacf286a58936d",
+      "bytes": 1092
+    },
+    {
+      "path": ".git/refs/heads/main",
+      "bytes": 41
+    },
+    {
+      "path": ".git/refs/remotes/origin/main",
+      "bytes": 41
+    },
+    {
+      "path": "QA.md",
+      "bytes": 3547
+    },
+    {
+      "path": "README.md",
+      "bytes": 858
+    },
+    {
+      "path": "app.js",
+      "bytes": 3519
+    },
+    {
+      "path": "assets/art-original.svg",
+      "bytes": 1942
+    },
+    {
+      "path": "assets/art-portrait.svg",
+      "bytes": 2255
+    },
+    {
+      "path": "assets/art-print.svg",
+      "bytes": 1891
+    },
+    {
+      "path": "decision-brief.md",
+      "bytes": 18020
+    },
+    {
+      "path": "decision.html",
+      "bytes": 24436
+    },
+    {
+      "path": "design-benchmark-50.md",
+      "bytes": 10971
+    },
+    {
+      "path": "design-systems-components-top50.json",
+      "bytes": 283266
+    },
+    {
+      "path": "design-systems.html",
+      "bytes": 20133
+    },
+    {
+      "path": "evidence.css",
+      "bytes": 2581
+    },
+    {
+      "path": "github-ranked.json",
+      "bytes": 23798
+    },
+    {
+      "path": "github-research.md",
+      "bytes": 26999
+    },
+    {
+      "path": "github-top20.json",
+      "bytes": 116289
+    },
+    {
+      "path": "index.html",
+      "bytes": 23001
+    },
+    {
+      "path": "local-baseline.json",
+      "bytes": 2081
+    },
+    {
+      "path": "performance-audit.md",
+      "bytes": 8046
+    },
+    {
+      "path": "performance-raw.json",
+      "bytes": 11273
+    },
+    {
+      "path": "primary-research.md",
+      "bytes": 8295
+    },
+    {
+      "path": "research.html",
+      "bytes": 42685
+    },
+    {
+      "path": "style.css",
+      "bytes": 13629
+    }
+  ],
+  "tests": [
+    {
+      "page": "index.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 457.30766600000015,
+      "requests": [
+        "http://127.0.0.1:51506/index.html",
+        "http://127.0.0.1:51506/style.css",
+        "http://127.0.0.1:51506/app.js",
+        "http://127.0.0.1:51506/assets/art-portrait.svg",
+        "http://127.0.0.1:51506/assets/art-original.svg",
+        "http://127.0.0.1:51506/assets/art-print.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-original.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1942",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-print.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1891",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 17.899999998509884,
+      "domContentLoaded": 129.70000000298023,
+      "load": 131.29999999701977,
+      "fcp": 168,
+      "lcp": 168,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/style.css",
+          "transfer": 13929,
+          "duration": 8.5
+        },
+        {
+          "name": "http://127.0.0.1:51506/app.js",
+          "transfer": 3819,
+          "duration": 8.699999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 12.100000001490116
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-original.svg",
+          "transfer": 2242,
+          "duration": 12.699999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-print.svg",
+          "transfer": 2191,
+          "duration": 16.5
+        },
+        {
+          "name": "http://127.0.0.1:51506/favicon.ico",
+          "transfer": 300,
+          "duration": 9.5
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 382.74129200000016,
+      "requests": [
+        "http://127.0.0.1:51506/index.html",
+        "http://127.0.0.1:51506/style.css",
+        "http://127.0.0.1:51506/app.js",
+        "http://127.0.0.1:51506/assets/art-portrait.svg",
+        "http://127.0.0.1:51506/assets/art-original.svg",
+        "http://127.0.0.1:51506/assets/art-print.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-original.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1942",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-print.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1891",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:09 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 1.2999999970197678,
+      "domContentLoaded": 20.200000002980232,
+      "load": 70.80000000447035,
+      "fcp": 96,
+      "lcp": 96,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/style.css",
+          "transfer": 13929,
+          "duration": 5.699999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/app.js",
+          "transfer": 3819,
+          "duration": 6.200000002980232
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 3.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-original.svg",
+          "transfer": 2242,
+          "duration": 3.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-print.svg",
+          "transfer": 2191,
+          "duration": 4.300000004470348
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 427.078708,
+      "requests": [
+        "http://127.0.0.1:51506/index.html",
+        "http://127.0.0.1:51506/style.css",
+        "http://127.0.0.1:51506/app.js",
+        "http://127.0.0.1:51506/assets/art-portrait.svg",
+        "http://127.0.0.1:51506/assets/art-original.svg",
+        "http://127.0.0.1:51506/assets/art-print.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-original.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1942",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-print.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1891",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 4,
+      "domContentLoaded": 28.799999997019768,
+      "load": 104.19999999552965,
+      "fcp": 148,
+      "lcp": 148,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/style.css",
+          "transfer": 13929,
+          "duration": 5.4000000059604645
+        },
+        {
+          "name": "http://127.0.0.1:51506/app.js",
+          "transfer": 3819,
+          "duration": 5.299999997019768
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 3
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-original.svg",
+          "transfer": 2242,
+          "duration": 3
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-print.svg",
+          "transfer": 2191,
+          "duration": 3.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 453.54012500000044,
+      "requests": [
+        "http://127.0.0.1:51506/index.html",
+        "http://127.0.0.1:51506/style.css",
+        "http://127.0.0.1:51506/app.js",
+        "http://127.0.0.1:51506/assets/art-portrait.svg",
+        "http://127.0.0.1:51506/assets/art-original.svg",
+        "http://127.0.0.1:51506/assets/art-print.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:10 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-original.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1942",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-print.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1891",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 2.399999998509884,
+      "domContentLoaded": 33.69999999552965,
+      "load": 136.5,
+      "fcp": 180,
+      "lcp": 180,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/style.css",
+          "transfer": 13929,
+          "duration": 6.699999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/app.js",
+          "transfer": 3819,
+          "duration": 7.699999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 5.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-original.svg",
+          "transfer": 2242,
+          "duration": 5.0999999940395355
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-print.svg",
+          "transfer": 2191,
+          "duration": 5.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 413.5936670000001,
+      "requests": [
+        "http://127.0.0.1:51506/index.html",
+        "http://127.0.0.1:51506/style.css",
+        "http://127.0.0.1:51506/app.js",
+        "http://127.0.0.1:51506/assets/art-portrait.svg",
+        "http://127.0.0.1:51506/assets/art-original.svg",
+        "http://127.0.0.1:51506/assets/art-print.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-original.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1942",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/assets/art-print.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "1891",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:11 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.5999999940395355,
+      "domContentLoaded": 86.80000000447035,
+      "load": 88.80000000447035,
+      "fcp": 128,
+      "lcp": 128,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/style.css",
+          "transfer": 13929,
+          "duration": 4.299999997019768
+        },
+        {
+          "name": "http://127.0.0.1:51506/app.js",
+          "transfer": 3819,
+          "duration": 4.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 3.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-original.svg",
+          "transfer": 2242,
+          "duration": 4.199999995529652
+        },
+        {
+          "name": "http://127.0.0.1:51506/assets/art-print.svg",
+          "transfer": 2191,
+          "duration": 5.800000004470348
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 384.8674999999994,
+      "requests": [
+        "http://127.0.0.1:51506/decision.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/decision.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "24436",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:12 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:12 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.7999999970197678,
+      "domContentLoaded": 11.800000004470348,
+      "load": 64,
+      "fcp": 116,
+      "lcp": 116,
+      "transfer": 24736,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 7
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 326.97950000000037,
+      "requests": [
+        "http://127.0.0.1:51506/decision.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/decision.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "24436",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:12 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:12 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.8999999985098839,
+      "domContentLoaded": 9.899999998509884,
+      "load": 13.399999998509884,
+      "fcp": 96,
+      "lcp": 96,
+      "transfer": 24736,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 7
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 374.5784169999997,
+      "requests": [
+        "http://127.0.0.1:51506/decision.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/decision.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "24436",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:13 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:13 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.5,
+      "domContentLoaded": 55.5,
+      "load": 61.29999999701977,
+      "fcp": 108,
+      "lcp": 108,
+      "transfer": 24736,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 4.9000000059604645
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 323.6214169999994,
+      "requests": [
+        "http://127.0.0.1:51506/decision.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/decision.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "24436",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:14 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:14 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.8999999985098839,
+      "domContentLoaded": 9.300000004470348,
+      "load": 11.900000005960464,
+      "fcp": 84,
+      "lcp": 84,
+      "transfer": 24736,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 4.699999995529652
+        }
+      ]
+    },
+    {
+      "page": "decision.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 364.8889589999999,
+      "requests": [
+        "http://127.0.0.1:51506/decision.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/decision.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "24436",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:14 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:14 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.7999999970197678,
+      "domContentLoaded": 8.5,
+      "load": 48.899999998509884,
+      "fcp": 84,
+      "lcp": 84,
+      "transfer": 24736,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 5.800000004470348
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 331.5928750000003,
+      "requests": [
+        "http://127.0.0.1:51506/research.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/research.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "42685",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:15 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:15 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 1.7999999970197678,
+      "domContentLoaded": 9.900000005960464,
+      "load": 12.600000001490116,
+      "fcp": 72,
+      "lcp": 72,
+      "transfer": 42985,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 5.100000001490116
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 322.02116699999897,
+      "requests": [
+        "http://127.0.0.1:51506/research.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/research.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "42685",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:15 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:15 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 1.3000000044703484,
+      "domContentLoaded": 10.600000001490116,
+      "load": 12.399999998509884,
+      "fcp": 64,
+      "lcp": 64,
+      "transfer": 42985,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 3.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 325.2697910000006,
+      "requests": [
+        "http://127.0.0.1:51506/research.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/research.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "42685",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:16 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:16 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.8999999985098839,
+      "domContentLoaded": 8.399999998509884,
+      "load": 9.5,
+      "fcp": 56,
+      "lcp": 56,
+      "transfer": 42985,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 3.100000001490116
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 1095.1666249999998,
+      "requests": [
+        "http://127.0.0.1:51506/research.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/research.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "42685",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:17 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:18 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 58.899999998509884,
+      "domContentLoaded": 719.0999999940395,
+      "load": 741.0999999940395,
+      "fcp": 796,
+      "lcp": 796,
+      "transfer": 42985,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 10.400000005960464
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 577.9089999999997,
+      "requests": [
+        "http://127.0.0.1:51506/research.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/research.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "42685",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:20 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:20 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 28.299999997019768,
+      "domContentLoaded": 54.899999998509884,
+      "load": 60.5,
+      "fcp": 228,
+      "lcp": 228,
+      "transfer": 42985,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 6.399999998509884
+        }
+      ]
+    },
+    {
+      "page": "design-systems.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 491.0024169999997,
+      "requests": [
+        "http://127.0.0.1:51506/design-systems.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/design-systems.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "20133",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:22 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:22 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 2.1999999955296516,
+      "domContentLoaded": 13.600000001490116,
+      "load": 16.899999998509884,
+      "fcp": 284,
+      "lcp": 284,
+      "transfer": 20433,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 5.100000001490116
+        }
+      ]
+    },
+    {
+      "page": "design-systems.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 655.5122499999998,
+      "requests": [
+        "http://127.0.0.1:51506/design-systems.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/design-systems.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "20133",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:23 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:23 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.8000000044703484,
+      "domContentLoaded": 44.600000001490116,
+      "load": 47.70000000298023,
+      "fcp": 128,
+      "lcp": 128,
+      "transfer": 20433,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 5.899999998509884
+        }
+      ]
+    },
+    {
+      "page": "design-systems.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 401.9917920000007,
+      "requests": [
+        "http://127.0.0.1:51506/design-systems.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/design-systems.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "20133",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:24 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:24 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 8.600000001490116,
+      "domContentLoaded": 15.700000002980232,
+      "load": 46.20000000298023,
+      "fcp": 176,
+      "lcp": 176,
+      "transfer": 20433,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 21.400000005960464
+        }
+      ]
+    },
+    {
+      "page": "design-systems.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 332.56266700000197,
+      "requests": [
+        "http://127.0.0.1:51506/design-systems.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/design-systems.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "20133",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:25 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:25 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 0.7000000029802322,
+      "domContentLoaded": 9.600000001490116,
+      "load": 11.200000002980232,
+      "fcp": 60,
+      "lcp": 60,
+      "transfer": 20433,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 4.5999999940395355
+        }
+      ]
+    },
+    {
+      "page": "design-systems.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 379.6204170000019,
+      "requests": [
+        "http://127.0.0.1:51506/design-systems.html",
+        "http://127.0.0.1:51506/evidence.css"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:51506/design-systems.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "20133",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:26 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:51506/evidence.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2581",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:26 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 5,
+      "domContentLoaded": 20.5,
+      "load": 60.100000001490116,
+      "fcp": 88,
+      "lcp": 88,
+      "transfer": 20433,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:51506/evidence.css",
+          "transfer": 2881,
+          "duration": 8.699999995529652
+        }
+      ]
+    }
+  ]
+}

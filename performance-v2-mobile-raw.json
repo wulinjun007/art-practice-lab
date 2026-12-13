@@ -1,0 +1,799 @@
+{
+  "time": "2026-12-13T09:43:01.654Z",
+  "environment": {
+    "node": "v22.12.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "viewport": "390x844",
+    "browser": "Google Chrome headless",
+    "conditions": "local HTTP, no-store, new browser context per attempt; browser process shared; no network throttling, other host workloads uncontrolled",
+    "iterations": 5
+  },
+  "files": [
+    {
+      "path": ".git/COMMIT_EDITMSG",
+      "bytes": 60
+    },
+    {
+      "path": ".git/HEAD",
+      "bytes": 21
+    },
+    {
+      "path": ".git/config",
+      "bytes": 317
+    },
+    {
+      "path": ".git/description",
+      "bytes": 73
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "bytes": 478
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "bytes": 896
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "bytes": 4726
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "bytes": 189
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "bytes": 424
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "bytes": 1649
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "bytes": 416
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "bytes": 1374
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "bytes": 4898
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "bytes": 544
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "bytes": 1492
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "bytes": 2783
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "bytes": 2308
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "bytes": 3650
+    },
+    {
+      "path": ".git/index",
+      "bytes": 1937
+    },
+    {
+      "path": ".git/info/exclude",
+      "bytes": 240
+    },
+    {
+      "path": ".git/logs/HEAD",
+      "bytes": 654
+    },
+    {
+      "path": ".git/logs/refs/heads/main",
+      "bytes": 654
+    },
+    {
+      "path": ".git/logs/refs/remotes/origin/main",
+      "bytes": 438
+    },
+    {
+      "path": ".git/objects/04/99b582cf4e2e8dca20e4e1e2eb9a4febe44bf9",
+      "bytes": 4892
+    },
+    {
+      "path": ".git/objects/05/0d1a541c7890e23506e9b5d11ee2818dafaf20",
+      "bytes": 208
+    },
+    {
+      "path": ".git/objects/0a/e58ed718a36211bac793125f4614021de16e71",
+      "bytes": 604
+    },
+    {
+      "path": ".git/objects/0e/2d656240a6b51b0d5a4544093299582c96733f",
+      "bytes": 10387
+    },
+    {
+      "path": ".git/objects/0f/82b0f59b6f9fa46efa3619c41db1e66310edc5",
+      "bytes": 1695
+    },
+    {
+      "path": ".git/objects/11/aafec50b8ac7251d014af3ceca47477f103db3",
+      "bytes": 2170
+    },
+    {
+      "path": ".git/objects/12/7c779b49077f40b86d682b0f4be9bc10b08b94",
+      "bytes": 1283
+    },
+    {
+      "path": ".git/objects/18/2467306f7e9816ff82bb21bd33c6dd9de96394",
+      "bytes": 11723
+    },
+    {
+      "path": ".git/objects/26/c5a07e1dff4aff880b4afac6addb03ab54a088",
+      "bytes": 599
+    },
+    {
+      "path": ".git/objects/26/c6a60aba179dd766504a3caf573b4ffe8f0169",
+      "bytes": 8261
+    },
+    {
+      "path": ".git/objects/2d/d7e1bcf99a489c6597f5f05389372758251110",
+      "bytes": 1537
+    },
+    {
+      "path": ".git/objects/2e/53b260040e0173c8a595160a0fb8d6d1cc86ac",
+      "bytes": 3836
+    },
+    {
+      "path": ".git/objects/31/e806272168ee08e89e81112c1c1cf92cdc8c20",
+      "bytes": 159
+    },
+    {
+      "path": ".git/objects/33/e68bbca861865b8f8244cea4b2e1693afb340d",
+      "bytes": 3479
+    },
+    {
+      "path": ".git/objects/3d/37853e3e2c34ed4bcf8eb7a633c1d68c552e01",
+      "bytes": 1053
+    },
+    {
+      "path": ".git/objects/50/eb5909eed9b949a93e2ee0f6fbbf0ed02e9e95",
+      "bytes": 7169
+    },
+    {
+      "path": ".git/objects/54/f159f29f34d8a9ed00e7e7f118d35adfb76d7b",
+      "bytes": 481
+    },
+    {
+      "path": ".git/objects/5c/182bfe49c42b45a78cab3929f1d8f1ffbcca46",
+      "bytes": 9766
+    },
+    {
+      "path": ".git/objects/60/9661646c488c0e1b4f5952d20c3289f644de9c",
+      "bytes": 658
+    },
+    {
+      "path": ".git/objects/66/97612b29fc922b2522e7e087f624cf36ebce05",
+      "bytes": 1024
+    },
+    {
+      "path": ".git/objects/6a/524d180a4b28de500938e9055cbdf5b5584533",
+      "bytes": 4555
+    },
+    {
+      "path": ".git/objects/6c/d647446ae8d73870651592a7f134f0a56b9d76",
+      "bytes": 123
+    },
+    {
+      "path": ".git/objects/7e/ee75b1596ee51c3acfc81efeef3cc76eec9983",
+      "bytes": 13054
+    },
+    {
+      "path": ".git/objects/8a/836c7ec7bf0be7b92b48e469228aa7705605d6",
+      "bytes": 791
+    },
+    {
+      "path": ".git/objects/8b/ca4af64ea26dcf4b95408c2699e144efb28090",
+      "bytes": 10782
+    },
+    {
+      "path": ".git/objects/92/0c5259d299f1f237812c899cccea555b64e65b",
+      "bytes": 4631
+    },
+    {
+      "path": ".git/objects/99/0261e0a951fe1a92c29a2f831cdbbe70da74d2",
+      "bytes": 697
+    },
+    {
+      "path": ".git/objects/9d/60ee76e951a98432e145d4ac23cbe7a0befeb4",
+      "bytes": 550
+    },
+    {
+      "path": ".git/objects/a1/887a3f6bb30e4673a125aa75c6069753ab07a6",
+      "bytes": 10217
+    },
+    {
+      "path": ".git/objects/b0/11ac8136e6400e55ea2f0bf3c60854d034526d",
+      "bytes": 4757
+    },
+    {
+      "path": ".git/objects/bd/fbb5d000cf1ad0654e40ef1d86e78978448765",
+      "bytes": 5400
+    },
+    {
+      "path": ".git/objects/c1/f2e9c98a5aa81fa7e3bab6210a8e02223032ab",
+      "bytes": 200
+    },
+    {
+      "path": ".git/objects/c9/6e89b920d9e9e78e665bc08a239c9d218a2c80",
+      "bytes": 15449
+    },
+    {
+      "path": ".git/objects/cb/624e43b5c522466fdf6eebb45361b7d920f640",
+      "bytes": 33409
+    },
+    {
+      "path": ".git/objects/d1/88801c548c12624ca3218ba784094eccb8849a",
+      "bytes": 1847
+    },
+    {
+      "path": ".git/objects/d2/08dfc83b6d8a5d852e1ed6183ad54f97d361ea",
+      "bytes": 13026
+    },
+    {
+      "path": ".git/objects/d3/100608598c9d3eca3cfeaebc9038ee43d9571e",
+      "bytes": 11751
+    },
+    {
+      "path": ".git/objects/d5/da4f4b142c9c4923e0cb02104cd4c9edb8239e",
+      "bytes": 1194
+    },
+    {
+      "path": ".git/objects/e0/5a8e2d2afe34a13b4c74b9c141f099784aca6f",
+      "bytes": 2279
+    },
+    {
+      "path": ".git/objects/e5/5a6d5d29f79be5b1881c6933eacf286a58936d",
+      "bytes": 1092
+    },
+    {
+      "path": ".git/refs/heads/main",
+      "bytes": 41
+    },
+    {
+      "path": ".git/refs/remotes/origin/main",
+      "bytes": 41
+    },
+    {
+      "path": "QA.md",
+      "bytes": 5792
+    },
+    {
+      "path": "README.md",
+      "bytes": 858
+    },
+    {
+      "path": "app.js",
+      "bytes": 3519
+    },
+    {
+      "path": "assets/art-original.svg",
+      "bytes": 1942
+    },
+    {
+      "path": "assets/art-portrait.svg",
+      "bytes": 2255
+    },
+    {
+      "path": "assets/art-print.svg",
+      "bytes": 1891
+    },
+    {
+      "path": "decision-brief.md",
+      "bytes": 18020
+    },
+    {
+      "path": "decision.html",
+      "bytes": 24436
+    },
+    {
+      "path": "design-benchmark-50.md",
+      "bytes": 10971
+    },
+    {
+      "path": "design-systems-components-top50.json",
+      "bytes": 283266
+    },
+    {
+      "path": "design-systems.html",
+      "bytes": 20133
+    },
+    {
+      "path": "evidence.css",
+      "bytes": 2581
+    },
+    {
+      "path": "github-ranked.json",
+      "bytes": 23798
+    },
+    {
+      "path": "github-research.md",
+      "bytes": 26999
+    },
+    {
+      "path": "github-top20.json",
+      "bytes": 116289
+    },
+    {
+      "path": "index.html",
+      "bytes": 23001
+    },
+    {
+      "path": "local-baseline.json",
+      "bytes": 2081
+    },
+    {
+      "path": "performance-audit.md",
+      "bytes": 8046
+    },
+    {
+      "path": "performance-raw.json",
+      "bytes": 11273
+    },
+    {
+      "path": "primary-research.md",
+      "bytes": 8295
+    },
+    {
+      "path": "research.html",
+      "bytes": 42685
+    },
+    {
+      "path": "style.css",
+      "bytes": 13629
+    }
+  ],
+  "tests": [
+    {
+      "page": "index.html",
+      "attempt": 1,
+      "status": 200,
+      "wall_with_wait": 907.3034579999994,
+      "requests": [
+        "http://127.0.0.1:52383/index.html",
+        "http://127.0.0.1:52383/style.css",
+        "http://127.0.0.1:52383/app.js",
+        "http://127.0.0.1:52383/assets/art-portrait.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:52383/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:54 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:54 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:54 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:54 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 28.899999998509884,
+      "domContentLoaded": 536.6000000014901,
+      "load": 554.7000000029802,
+      "fcp": 532,
+      "lcp": 532,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:52383/style.css",
+          "transfer": 13929,
+          "duration": 24.299999997019768
+        },
+        {
+          "name": "http://127.0.0.1:52383/app.js",
+          "transfer": 3819,
+          "duration": 23.30000000447035
+        },
+        {
+          "name": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 8.800000004470348
+        },
+        {
+          "name": "http://127.0.0.1:52383/favicon.ico",
+          "transfer": 300,
+          "duration": 2.2000000029802322
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 2,
+      "status": 200,
+      "wall_with_wait": 445.4471249999997,
+      "requests": [
+        "http://127.0.0.1:52383/index.html",
+        "http://127.0.0.1:52383/style.css",
+        "http://127.0.0.1:52383/app.js",
+        "http://127.0.0.1:52383/assets/art-portrait.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:52383/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:56 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:56 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:56 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:56 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 2.399999998509884,
+      "domContentLoaded": 89.39999999850988,
+      "load": 90.60000000149012,
+      "fcp": 104,
+      "lcp": 104,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:52383/style.css",
+          "transfer": 13929,
+          "duration": 5.799999997019768
+        },
+        {
+          "name": "http://127.0.0.1:52383/app.js",
+          "transfer": 3819,
+          "duration": 8.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 10.399999998509884
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 3,
+      "status": 200,
+      "wall_with_wait": 438.89558300000044,
+      "requests": [
+        "http://127.0.0.1:52383/index.html",
+        "http://127.0.0.1:52383/style.css",
+        "http://127.0.0.1:52383/app.js",
+        "http://127.0.0.1:52383/assets/art-portrait.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:52383/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:57 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:57 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:57 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:57 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 1.7999999970197678,
+      "domContentLoaded": 88.80000000447035,
+      "load": 90.60000000149012,
+      "fcp": 144,
+      "lcp": 144,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:52383/style.css",
+          "transfer": 13929,
+          "duration": 5.200000002980232
+        },
+        {
+          "name": "http://127.0.0.1:52383/app.js",
+          "transfer": 3819,
+          "duration": 5.199999995529652
+        },
+        {
+          "name": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 1.9000000059604645
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 4,
+      "status": 200,
+      "wall_with_wait": 517.4647500000001,
+      "requests": [
+        "http://127.0.0.1:52383/index.html",
+        "http://127.0.0.1:52383/style.css",
+        "http://127.0.0.1:52383/app.js",
+        "http://127.0.0.1:52383/assets/art-portrait.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:52383/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:57 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:58 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:58 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:58 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 4.0999999940395355,
+      "domContentLoaded": 54.399999998509884,
+      "load": 151.70000000298023,
+      "fcp": 176,
+      "lcp": 176,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:52383/style.css",
+          "transfer": 13929,
+          "duration": 7.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:52383/app.js",
+          "transfer": 3819,
+          "duration": 7.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 4.100000001490116
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "attempt": 5,
+      "status": 200,
+      "wall_with_wait": 457.12504199999967,
+      "requests": [
+        "http://127.0.0.1:52383/index.html",
+        "http://127.0.0.1:52383/style.css",
+        "http://127.0.0.1:52383/app.js",
+        "http://127.0.0.1:52383/assets/art-portrait.svg"
+      ],
+      "failed": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:52383/index.html",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "connection": "keep-alive",
+            "content-length": "23001",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Sun, 13 Dec 2026 09:42:59 GMT",
+            "keep-alive": "timeout=5"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/style.css",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "13629",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:59 GMT",
+            "content-type": "text/css; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/app.js",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "3519",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:59 GMT",
+            "content-type": "text/javascript; charset=utf-8",
+            "connection": "keep-alive"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-length": "2255",
+            "keep-alive": "timeout=5",
+            "date": "Sun, 13 Dec 2026 09:42:59 GMT",
+            "content-type": "image/svg+xml",
+            "connection": "keep-alive"
+          }
+        }
+      ],
+      "ttfb": 13.5,
+      "domContentLoaded": 53.5,
+      "load": 100,
+      "fcp": 148,
+      "lcp": 148,
+      "transfer": 23301,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:52383/style.css",
+          "transfer": 13929,
+          "duration": 10.100000001490116
+        },
+        {
+          "name": "http://127.0.0.1:52383/app.js",
+          "transfer": 3819,
+          "duration": 10.199999995529652
+        },
+        {
+          "name": "http://127.0.0.1:52383/assets/art-portrait.svg",
+          "transfer": 2555,
+          "duration": 1.8999999985098839
+        }
+      ]
+    }
+  ]
+}
